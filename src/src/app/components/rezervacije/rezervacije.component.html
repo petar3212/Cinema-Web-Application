@@ -1,0 +1,19 @@
+<h2>Moje rezervacije</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Film</th>
+      <th>Datum</th>
+      <th>Broj mesta</th>
+      <th>Akcija</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let rezervacija of rezervacije">
+      <td>{{ rezervacija.film }}</td>
+      <td>{{ rezervacija.datum }}</td>
+      <td>{{ rezervacija.brojMesta }}</td>
+      <td><button (click)="obrisiRezervaciju(rezervacija.film)">Obriši</button></td>
+    </tr>
+  </tbody>
+</table>

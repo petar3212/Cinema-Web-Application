@@ -1,0 +1,13 @@
+<div class="recenzije">
+    <h2>Recenzije filmova</h2>
+    <div *ngFor="let recenzija of recenzije">
+      <p><strong>{{ recenzija.korisnik }}</strong>: ★{{ recenzija.ocena }}</p>
+      <p>{{ recenzija.komentar }}</p>
+    </div>
+  
+    <h3>Dodaj svoju recenziju</h3>
+    <input [(ngModel)]="novaRecenzija.korisnik" placeholder="Vaše ime">
+    <input [(ngModel)]="novaRecenzija.ocena" type="number" min="1" max="5" placeholder="Ocena (1-5)">
+    <textarea [(ngModel)]="novaRecenzija.komentar" placeholder="Vaš komentar"></textarea>
+    <button (click)="dodajRecenziju()">Dodaj recenziju</button>
+  </div>

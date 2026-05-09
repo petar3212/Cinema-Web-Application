@@ -1,0 +1,42 @@
+.pretraga {
+    padding: 20px;
+  }
+  
+  .search-container {
+    margin-bottom: 20px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  .filmovi-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .film-card {
+    width: 300px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+  }
+  
+  .film-card h3 {
+    margin: 0;
+    font-size: 18px;
+  }
+  
+  .film-card p {
+    font-size: 14px;
+  }
+  
+  .projekcije {
+    margin-top: 10px;
+  }

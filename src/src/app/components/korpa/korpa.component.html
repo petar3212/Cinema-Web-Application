@@ -1,0 +1,24 @@
+<div class="korpa">
+  <h3>Vaša Korpa</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Film</th>
+        <th>Datum</th>
+        <th>Vreme</th>
+        <th>Cena</th>
+        <th>Akcija</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let rezervacija of rezervacije">
+        <td>{{ rezervacija.naziv }}</td>
+        <td>{{ rezervacija.datum }}</td>
+        <td>{{ rezervacija.vreme }}</td>
+        <td>{{ rezervacija.cenaKarte }} RSD</td>
+        <td><button (click)="obrisiRezervaciju(rezervacija.id)">Obriši</button></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4>Ukupna cena: {{ ukupnaCena() }} RSD</h4>
+</div>

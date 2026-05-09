@@ -1,0 +1,9 @@
+<h2>{{ film?.naziv }}</h2>
+<p>{{ film?.opis }}</p>
+<h3>Projekcije</h3>
+<ul>
+  <li *ngFor="let projekcija of projekcije">
+    {{ projekcija.datumVreme }} - Cena: {{ projekcija.cena }} RSD
+    <button>Rezerviši</button>
+  </li>
+</ul>

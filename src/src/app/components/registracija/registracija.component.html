@@ -1,0 +1,21 @@
+<div class="registracija-container">
+    <h2>Registracija</h2>
+    <form [formGroup]="registracijaForm" (ngSubmit)="onSubmit()">
+    <label for="ime">Ime i prezime:</label>
+    <input id="ime" formControlName="ime" type="text" required />
+     
+        <label for="email">Email:</label>
+    <input id="email" formControlName="email" type="email" required />
+     
+        <label for="telefon">Telefon:</label>
+    <input id="telefon" formControlName="telefon" type="tel" required />
+     
+        <label for="adresa">Adresa:</label>
+    <input id="adresa" formControlName="adresa" type="text" required />
+     
+        <label for="lozinka">Lozinka:</label>
+    <input id="lozinka" formControlName="lozinka" type="password" required />
+     
+        <button type="submit" [disabled]="registracijaForm.invalid">Registruj se</button>
+    </form>
+    </div>

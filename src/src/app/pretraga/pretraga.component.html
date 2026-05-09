@@ -1,0 +1,26 @@
+<div class="pretraga">
+    <h2>Pretraga Filmova</h2>
+    
+    <div class="search-container">
+      <input type="text" [(ngModel)]="kriterijum" (input)="pretrazi()" placeholder="Pretraži filmove...">
+    </div>
+  
+    <div class="filmovi-list">
+      <div *ngFor="let film of filteredFilms" class="film-card">
+        <h3>{{ film.naziv }}</h3>
+        <p>{{ film.opis }}</p>
+        <p><strong>Žanr:</strong> {{ film.zanr }}</p>
+        <p><strong>Režiser:</strong> {{ film.reziser }}</p>
+        <p><strong>Glumci:</strong> {{ film.glumci.join(', ') }}</p>
+        <p><strong>Datum izlaska:</strong> {{ film.datumIzlaska }}</p>
+        <div class="projekcije">
+          <p><strong>Projekcije:</strong></p>
+          <ul>
+            <li *ngFor="let projekcija of film.projekcije">
+              {{ projekcija.datum }} u {{ projekcija.vreme }}
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
